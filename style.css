@@ -201,21 +201,6 @@
   height: 100%;
 }
 
-.hemsida .component-5 {
-  grid-row: 2 / 3;
-  grid-column: 1 / 2;
-  position: relative;
-  width: 100%;
-  height: 100%;
-}
-
-.hemsida .component-6 {
-  grid-row: 2 / 3;
-  grid-column: 2 / 3;
-  position: relative;
-  width: 100%;
-  height: 100%;
-}
 :root {
   --variable-collection-number: 30px;
   --variable-collection-number-2: 28px;
